@@ -1,4 +1,4 @@
-* MVP List
+* [MVP List](https://github.com/Roots2D/thunk/wiki/MVP-List)
 * Database Schema
 * Routes
 * Sample State
