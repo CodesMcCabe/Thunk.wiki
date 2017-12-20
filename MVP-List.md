@@ -1,3 +1,6 @@
+* Auth
+* Heroku Hosting
+* Production README
 * Live chat
 * Channels
 * Direct Message
