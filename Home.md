@@ -2,6 +2,6 @@
 * Database Schema
 * Routes
 * Sample State
-* Component Hierarchy
+* [Component Hierarchy](https://github.com/Roots2D/thunk/wiki/React-Component-Hierarchy)
 * [Wireframes](https://github.com/Roots2D/thunk/wiki/Wireframes)
 
