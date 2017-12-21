@@ -4,9 +4,11 @@
 
 ![NewUser](images/NewUser.png)
 
-> 
+
+***
+
 *** 
-> 
+
 
 # New Session
 
