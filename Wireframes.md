@@ -15,3 +15,7 @@
 ***
 
 ![NewSession](images/NewSession.png)
+
+***
+
+***
