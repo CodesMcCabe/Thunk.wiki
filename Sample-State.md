@@ -8,7 +8,7 @@
         description: 'general chat',
         img_url: 'thunk logo',
         user_ids: [1, 2, 3],
-        message_ids: [1, 2]
+        message_ids: [4, 5]
       },
       2: {
         id: 2,
@@ -23,24 +23,27 @@
       6: {
         id: 1,
         username: 'cody',
-        img_url: 'cody_pic'
+        img_url: 'cody_pic',
+        status: 'active'
       }
       7: {
         id: 2,
         username: 'bob',
-        img_url: 'bob_pic'
+        img_url: 'bob_pic',
+        status: 'away'
       },
       8: {
         id: 3,
         username: 'sally',
-        img_url: 'sally_pic'
+        img_url: 'sally_pic',
+        status: 'busy'
       }
     },
     
     messages: {
       4: {
         id: 4,
-        body: 'asdf',
+        body: 'I love to thunk!',
         user_id: 1,
         channel_id: 1,
         time: timestamp,
@@ -48,7 +51,7 @@
       },
       5: {
         id: 5
-        body: 'asdf',
+        body: 'It's Thunkin' time!',
         user_id: 1,
         channel_id: 1,
         time: timestamp,
@@ -60,7 +63,6 @@
   ui: {
     dropdown: null, // or the dropdown itself
     loading: true,
-    modal: true,
     currentChannel: 1,
   }
   
@@ -73,8 +75,8 @@
   session: {
     currentUser: {
       id: 1,
-      username: 'asdf',
-      img_url: 'asdfasdf'
+      username: 'cody',
+      img_url: 'cody_pic'
     },
     email: "example@email.com",
   }
