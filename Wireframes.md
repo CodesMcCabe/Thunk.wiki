@@ -1,1 +1,1 @@
-![NewUser](image/NewUser.png)
+![NewUser](images/NewUser.png)
