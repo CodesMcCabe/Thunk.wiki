@@ -1,3 +1,5 @@
 # New User
+***
 
-![NewUser](images/NewUser.png)
+
+![NewUser](images/NewUser.png)> 
