@@ -3,5 +3,5 @@
 * Routes
 * Sample State
 * Component Hierarchy
-* Wireframes
+* [Wireframes](https://github.com/Roots2D/thunk/wiki/Wireframes)
 
