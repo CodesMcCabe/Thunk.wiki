@@ -25,4 +25,6 @@
   * Same routes as channels
 * ### Messages
   * `GET /api/messages` - returns all messages
-  * `GET /api/messages`
+  * `GET /api/messages/:id` - returns message
+  * `POST /api/messages` - creates a message
+  * `DELETE /api/messages/:id` - deletes message, if owner 
