@@ -15,9 +15,14 @@
   * `GET /api/users` - returns the user information for users in the channel/dm
   * `POST /api/users` - sign up
 * ### Channels
-  * `GET /api/channels` - returns all channels user is subscribed to
-  * `GET /api/channels/:id` - returns channel
-  * `POST /api/channels` - creates a channel
-  * `PATCH /api/channels/:id` - edits a channel
+  * `GET /api/messages/channels` - returns all channels user is subscribed to
+  * `GET /api/messages/channels/:id` - returns channel
+  * `POST /api/messages/channels` - creates a channel
+  * `PATCH /api/messages/channels/:id` - edits a channel, if owner
+  * `DELETE /api/messages/channels/:id` - deletes channel, if owner
 * ### DirectMessages
+  * `GET /api/messages/directmessage` - returns all direct messages user is subscribed to
+  * Same routes as channels
 * ### Messages
+  * `GET /api/messages` - returns all messages
+  * `GET /api/messages`
