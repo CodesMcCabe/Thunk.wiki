@@ -10,8 +10,8 @@
 
 
 ## API EndPoints
-```
-### Users
-### Channels
-### DirectMessages
-### Messages
+
+Users
+Channels
+DirectMessages
+Messages
