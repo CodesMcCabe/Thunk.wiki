@@ -14,7 +14,10 @@
 7. **Teams or multi-person DM**
   * _Private messages between multiple users_
 
-**Bonus** 
+***
+
+
+### Bonus 
 1. **Search Messages**
   * _Ability to search for messages from a specific user_
 2. **Notifications**
