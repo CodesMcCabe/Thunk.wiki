@@ -1,9 +1,9 @@
 ## Frontend Routes
 * `/login`
 * `/signup`
-* `/messages/:channelID`
+* `/messages/:channelId`
 * `/messages/channel/new`
-* `/messages/:directmessageID`
+* `/messages/:directmessageId`
 * `/messages/directmessage/new`
 
 ***
