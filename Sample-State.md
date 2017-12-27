@@ -61,7 +61,7 @@
   },
   
   ui: {
-    dropdown: null, // or the dropdown itself
+    dropdown: false, // or the dropdown itself
     loading: true,
     currentChannel: 1,
   }
