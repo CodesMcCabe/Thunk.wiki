@@ -7,8 +7,12 @@
 
 # Auth
 * Components
-  * SessionContainer
-  * NewUserContainer
+  * Session
+    * SessionContainer
+    * SessionForm
+  * User
+    * NewUserContainer
+    * NewUserForm
 * State
   * Session
 
