@@ -1,9 +1,9 @@
 ### MVP's
 
-**1. Auth**
-**2. Heroku Hosting**
-**3. Production README**
-**4. Live chat**
+1. Auth
+2. Heroku Hosting
+3. Production README
+4. Live chat
 * Establish a open connection between client & server using websockets
 * Messages instantaneously displayed to all subscribed users
 5. Channels
