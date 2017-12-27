@@ -1,6 +1,6 @@
 # MVP's
 
-1. Auth
+1. ### Auth
 2. Heroku Hosting
 3. Production README
 4. Live chat
