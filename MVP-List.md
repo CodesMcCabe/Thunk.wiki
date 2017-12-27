@@ -1,11 +1,11 @@
 ### MVP's
 
-1. **Auth**
-2. **Heroku Hosting**
+1. Auth
+2. Heroku Hosting
 3. Production README
 4. Live chat
-* Establish a open connection between client & server using websockets
-* Messages instantaneously displayed to all subscribed users
+* _Establish a open connection between client & server using websockets_
+* _Messages instantaneously displayed to all subscribed users_
 5. Channels
   * Separate chatrooms only including users subscribed to specific channel
   * Ability to create, destroy, join, or leave channel
