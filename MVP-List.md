@@ -4,8 +4,8 @@
 2. Heroku Hosting
 3. Production README
 4. Live chat
-* Establish a open connection between client & server using websockets
-  * Messages instantaneously displayed to all subscribed users
+  1. Establish a open connection between client & server using websockets
+  1. Messages instantaneously displayed to all subscribed users
 5. Channels
   * Separate chatrooms only including users subscribed to specific channel
   * Ability to create, destroy, join, or leave channel
