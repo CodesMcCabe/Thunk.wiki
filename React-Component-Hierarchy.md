@@ -14,7 +14,7 @@
     * NewUserContainer
     * NewUserForm
 * State
-  * Session
+  * Session, UserID
 
 # Live Chat
 * Components
