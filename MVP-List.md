@@ -1,4 +1,4 @@
-## ### MVP's
+# MVP's
 
 1. Auth
 2. Heroku Hosting
