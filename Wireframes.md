@@ -18,4 +18,11 @@
 
 ***
 
+
 ***
+
+# Channels/DMs
+
+***
+
+![channels](images/channels.png)
